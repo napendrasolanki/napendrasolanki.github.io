@@ -103,7 +103,9 @@
     .sports-list{padding-left:18px;margin:0;color:var(--muted);font-size:.94rem}
     .sports-list li{margin:7px 0}
     .manuscript-list{list-style:none;margin:0;padding:0}
-    .manuscript-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:1rem;color:var(--heading);font-weight:550}
+    .manuscript-list li{display:flex;align-items:center;gap:14px;margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:1rem;color:var(--heading);font-weight:550}
+    .manuscript-id{display:inline-grid;place-items:center;flex:none;width:38px;height:34px;border-radius:5px;background:#3976B5;color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.15rem;font-weight:600;line-height:1}
+    .manuscript-id sub{font-size:.68em;font-style:normal;line-height:0;vertical-align:-.25em}
     .manuscript-list li:last-child{border-bottom:1px solid var(--line)}
     .contact{padding-block:42px 52px}
     .contact-grid{display:flex;align-items:baseline;justify-content:space-between;gap:28px;flex-wrap:wrap}
@@ -251,9 +253,9 @@
     <section id="manuscripts" aria-labelledby="manuscripts-heading">
       <h2 id="manuscripts-heading">Working manuscripts</h2>
       <ul class="manuscript-list">
-        <li>Fair and Efficient Allocation of Conflicting Items</li>
-        <li>Shared Resource Allocation with Bounded Conflicts Over General Interval Graphs</li>
-        <li>Fair and Efficient Allocation of Upcoming Items</li>
+        <li><span class="manuscript-id"><span>P<sub>1</sub></span></span><span>Fair and Efficient Allocation of Conflicting Items</span></li>
+        <li><span class="manuscript-id"><span>P<sub>2</sub></span></span><span>Shared Resource Allocation with Bounded Conflicts Over General Interval Graphs</span></li>
+        <li><span class="manuscript-id"><span>P<sub>3</sub></span></span><span>Fair and Efficient Allocation of Upcoming Items</span></li>
       </ul>
     </section>
 
