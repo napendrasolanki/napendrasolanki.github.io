@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Napendra Solanki — researcher in theoretical computer science, computational social choice, and approximation algorithms. Research, publications, teaching, and academic service.">
+  <meta property="og:title" content="Napendra Solanki | Academic Homepage">
+  <meta property="og:description" content="Theoretical computer science, computational social choice, and approximation algorithms.">
+  <title>Napendra Solanki | Academic Homepage</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:light;--bg:#fcfcfa;--surface:#f3f5f3;--text:#202c33;--muted:#59666c;--heading:#172d39;--accent:#245b67;--line:#d9dedb;--focus:#20677d;--nav:rgba(252,252,250,.96);--shadow:0 12px 36px rgba(28,49,52,.08)}
+    :root[data-theme="dark"]{color-scheme:dark;--bg:#172127;--surface:#202e35;--text:#e5eaea;--muted:#b0bec1;--heading:#f3f6f2;--accent:#9bced4;--line:#3c4c52;--focus:#9bced4;--nav:rgba(23,33,39,.96);--shadow:0 12px 36px rgba(0,0,0,.24)}
+    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#172127;--surface:#202e35;--text:#e5eaea;--muted:#b0bec1;--heading:#f3f6f2;--accent:#9bced4;--line:#3c4c52;--focus:#9bced4;--nav:rgba(23,33,39,.96);--shadow:0 12px 36px rgba(0,0,0,.24)}}
+    *,*::before,*::after{box-sizing:border-box}
+    [hidden]{display:none!important}
+    html{scroll-behavior:smooth;scroll-padding-top:94px}
+    body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15.5px;line-height:1.7;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    h1,h2,h3,p{margin-top:0} h1,h2{font-family:Georgia,"Times New Roman",serif;color:var(--heading);font-weight:500;line-height:1.13;letter-spacing:-.035em}
+    h1{font-size:clamp(2.9rem,5.7vw,4.9rem);margin:12px 0 16px}
+    h2{font-size:clamp(1.95rem,3.2vw,2.7rem);margin-bottom:24px}
+    h3{color:var(--heading);font-size:1rem;line-height:1.45;margin-bottom:7px;font-weight:650}
+    a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+    a:hover{text-decoration-thickness:2px}
+    button{font:inherit;color:inherit}
+    button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+    button{cursor:pointer}
+    .container{max-width:1120px;width:calc(100% - 84px);margin-inline:auto}
+    .skip{position:absolute;z-index:5;left:16px;top:-100px;background:var(--heading);color:var(--bg);padding:8px 12px}
+    .skip:focus{top:12px}
+    .site-head{position:sticky;z-index:3;top:0;background:var(--nav);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav-inner{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .wordmark{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.025em;font-size:1.25rem;color:var(--heading);text-decoration:none;white-space:nowrap}
+    .nav-controls{display:flex;align-items:center;gap:21px}
+    nav{display:flex;align-items:center;gap:23px}
+    nav a{font-size:.86rem;font-weight:530;color:var(--muted);text-decoration:none;white-space:nowrap}
+    nav a:hover,nav a[aria-current="location"]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+    .theme,.menu-toggle{border:1px solid var(--line);border-radius:6px;background:transparent;min-height:36px;padding:6px 10px;display:inline-flex;align-items:center;justify-content:center;font-size:.83rem;line-height:1.2}
+    .theme{width:36px;padding:0;font-size:18px}
+    .theme:hover,.menu-toggle:hover,.filter:hover{background:var(--surface)}
+    .menu-toggle{display:none}
+    .hero{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:70px;align-items:center;padding-block:72px 58px}
+    .hero .role{font-size:.81rem;font-weight:650;letter-spacing:.06em;color:var(--accent);margin:0}
+    .hero .field{font-size:1.21rem;color:var(--heading);line-height:1.5;max-width:660px;margin-bottom:22px}
+    .hero .bio{max-width:690px;color:var(--muted);margin:0 0 25px;line-height:1.78}
+    .hero-links{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+    .hero-links a,.pub-links a,.bib-btn{font-weight:600;font-size:.86rem;text-decoration:none}
+    .hero-links a:hover,.pub-links a:hover,.bib-btn:hover{text-decoration:underline}
+    .hero-links .primary{border:1px solid var(--accent);border-radius:5px;padding:8px 13px;color:var(--bg);background:var(--accent);text-decoration:none}
+    .hero-links .primary:hover{opacity:.88}
+    .portrait{margin:0;position:relative;align-self:center}
+    .portrait-frame{overflow:hidden;border-radius:7px;border:1px solid var(--line);box-shadow:var(--shadow);height:300px}
+    .portrait img{display:block;width:100%;height:auto;transform:scale(1.5);transform-origin:55% 13%}
+    .portrait figcaption{margin-top:10px;color:var(--muted);font-size:.82rem;line-height:1.5;text-align:center}
+    section{padding-block:42px;border-top:1px solid var(--line)}
+    .section-intro{color:var(--muted);max-width:760px;margin-bottom:25px}
+    .news-list{list-style:none;margin:0;padding:0}
+    .news-list li{display:grid;grid-template-columns:144px 1fr;gap:23px;padding:9px 0;align-items:baseline}
+    .news-list time,.date,.pub-year{font-size:.83rem;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:540}
+    .news-list strong{color:var(--heading);font-weight:650}
+    .research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-bottom:30px}
+    .research-item{border-top:2px solid var(--accent);padding-top:16px}
+    .research-item p{font-size:.92rem;color:var(--muted);margin-bottom:0}
+    .thesis{padding:22px 24px;background:var(--surface);border-left:2px solid var(--accent);border-radius:0 5px 5px 0}
+    .thesis h3{font-family:Georgia,"Times New Roman",serif;font-size:1.36rem;font-weight:500;letter-spacing:-.02em;margin:6px 0 10px}
+    .thesis p{color:var(--muted);margin:0;font-size:.9rem}
+    .thesis .status{color:var(--accent);font-size:.77rem;font-weight:650;letter-spacing:.035em}
+    .section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .section-heading h2{margin-bottom:20px}
+    .section-heading>a{font-size:.86rem}
+    .filters{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:17px}
+    .filter{background:transparent;font-size:.83rem;border:1px solid var(--line);border-radius:4px;padding:5px 12px;line-height:1.6}
+    .filter[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+    .publication{display:grid;grid-template-columns:75px 1fr;gap:18px;border-top:1px solid var(--line);padding:20px 0 19px;align-items:baseline}
+    .publication:last-of-type{border-bottom:1px solid var(--line)}
+    .publication[hidden]{display:none}
+    .pub-title{font-size:1.05rem;line-height:1.45;margin-bottom:4px}
+    .authors,.venue{font-size:.89rem;line-height:1.55;margin:0 0 5px;color:var(--muted)}
+    .authors strong{color:var(--text);font-weight:650}
+    .venue{margin:0}
+    .venue em{color:var(--heading);font-style:italic}
+    .pub-links{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;margin-top:9px}
+    .bib-btn{padding:0;border:none;background:none;color:var(--accent);font-family:inherit}
+    details.bib{padding-top:9px;color:var(--accent);font-size:.84rem}
+    details.bib summary{cursor:pointer;width:max-content}
+    .bib-actions{display:flex;align-items:center;gap:10px}
+    .bib pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:12px;font-size:.78rem;color:var(--text);max-width:100%;line-height:1.6}
+    .entries{list-style:none;padding:0;margin:0}
+    .entry{display:grid;grid-template-columns:144px 1fr;gap:23px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+    .entry:last-child{border-bottom:0}
+    .entry h3{margin:0 0 2px}
+    .entry p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.6}
+    .two-column{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+    .two-column .entry{grid-template-columns:105px 1fr;gap:13px}
+    .two-column h3.subhead{font-size:1.1rem;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:4px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;list-style:none;margin:15px 0 0;padding:0}
+    .tags li{font-size:.84rem;border:1px solid var(--line);background:var(--surface);padding:4px 9px;border-radius:4px}
+    .teaching-top{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .teaching-top .entry{display:block;border:0;padding:0}
+    .teaching-top .entry .date{display:block;margin-bottom:4px}
+    .small-heading{font-size:.92rem;color:var(--heading);margin:28px 0 0}
+    .sports-list{padding-left:18px;margin:0;color:var(--muted);font-size:.94rem}
+    .sports-list li{margin:7px 0}
+    .contact{padding-block:42px 52px}
+    .contact-grid{display:flex;align-items:baseline;justify-content:space-between;gap:28px;flex-wrap:wrap}
+    .contact p{color:var(--muted);margin:0 0 9px}
+    .contact-title{margin-bottom:16px}
+    .contact-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
+    footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.8rem}
+    footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap;border:0}
+    @media(max-width:980px){
+      .container{width:calc(100% - 56px)}
+      nav{gap:15px}.nav-controls{gap:12px}.hero{gap:38px;grid-template-columns:minmax(0,1fr) 235px;padding-block:56px 46px}
+      .portrait-frame{height:270px}
+    }
+    @media(max-width:760px){
+      html{scroll-padding-top:76px}
+      .container{width:calc(100% - 36px)}
+      .nav-inner{min-height:60px;gap:10px;flex-wrap:wrap}
+      .wordmark{font-size:1.12rem}
+      .nav-controls{gap:8px}
+      .js .menu-toggle{display:inline-flex}
+      nav{position:absolute;top:100%;left:0;right:0;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--bg);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;box-shadow:var(--shadow)}
+      nav a{padding:9px 6px}
+      .js nav:not(.open){display:none}
+      body:not(.js) .site-head{position:static}
+      body:not(.js) nav{position:static;width:100%;box-shadow:none;padding:0 0 10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+      .hero{grid-template-columns:minmax(0,1fr) 116px;gap:20px;padding-block:34px 32px;align-items:start}
+      h1{font-size:clamp(2.25rem,8vw,3.8rem);margin:8px 0 10px}
+      .hero .role{font-size:.7rem;letter-spacing:.025em}
+      .hero .field{font-size:1.04rem;margin-bottom:12px}
+      .hero .bio{grid-column:1/-1;font-size:.94rem}
+      .hero .hero-intro{display:contents}
+      .hero .intro-main{grid-column:1;grid-row:1}
+      .hero .bio{grid-row:2;margin:0;line-height:1.7}
+      .hero-links{grid-column:1/-1;grid-row:3;gap:11px 16px}
+      .portrait{grid-row:1;grid-column:2;align-self:center}
+      .portrait-frame{height:146px}
+      .portrait figcaption{display:none}
+      section{padding-block:31px}
+      h2{margin-bottom:19px}
+      .research-grid{grid-template-columns:1fr;gap:18px}
+      .research-item{padding-top:12px}
+      .news-list li,.entry{grid-template-columns:100px 1fr;gap:12px}
+      .publication{grid-template-columns:47px 1fr;gap:12px;padding:17px 0}
+      .two-column,.teaching-top{grid-template-columns:1fr;gap:24px}
+      .two-column .entry{grid-template-columns:100px 1fr;gap:12px}
+      .thesis{padding:17px 16px}
+      .contact{padding-bottom:32px}
+      .section-heading>a{margin-bottom:16px}
+    }
+    @media(max-width:360px){.hero{grid-template-columns:minmax(0,1fr) 96px;gap:14px}.portrait-frame{height:125px}.wordmark{font-size:1rem}.news-list li,.entry,.two-column .entry{grid-template-columns:83px 1fr;gap:10px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{
+      :root{--bg:#fff;--text:#222;--heading:#111;--muted:#444;--accent:#244650;--line:#aaa;--surface:#f7f7f7}
+      body{font-size:11pt}.container{width:100%;max-width:none}.site-head,.filters,.bib,.hero-links,.contact-links,footer{display:none!important}
+      .hero{padding-block:10px 20px;grid-template-columns:1fr 120px;gap:25px}.portrait-frame{height:145px;box-shadow:none}.portrait figcaption{display:none}
+      h1{font-size:30pt}h2{font-size:20pt}.publication[hidden]{display:grid}section{padding-block:18px}.publication,.entry,.research-item,.thesis{break-inside:avoid}
+      a{text-decoration:none;color:#222}
+    }
+  </style>
+  <script>
+    try{const theme=localStorage.getItem('ns-theme');if(theme==='light'||theme==='dark')document.documentElement.dataset.theme=theme}catch{}
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Napendra Solanki","jobTitle":"Research Intern","affiliation":[{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Gandhinagar"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Ropar"}],"sameAs":["https://scholar.google.com/citations?user=D21LlhQAAAAJ","https://dblp.org/pid/215/3847.html","https://orcid.org/0000-0001-8755-3211"],"knowsAbout":["Theoretical computer science","Computational social choice","Approximation algorithms"]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="container nav-inner">
+      <a class="wordmark" href="#home">Napendra Solanki</a>
+      <div class="nav-controls">
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#service">Service</a>
+          <a href="Napendra_Solanki_CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+        </nav>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+        <button class="theme" type="button" aria-label="Switch color theme" title="Switch color theme" hidden>◐</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <div id="home" class="hero">
+      <div class="hero-intro">
+        <div class="intro-main">
+          <p class="role">Research Intern · IIT Gandhinagar</p>
+          <h1>Napendra Solanki</h1>
+          <p class="field">Theoretical Computer Science · Computational Social Choice · Approximation Algorithms</p>
+        </div>
+        <p class="bio">I am a research intern at the Indian Institute of Technology Gandhinagar, hosted by Dr. Manisha Padala. I have submitted my Ph.D. thesis in Computer Science and Engineering at IIT Ropar under the supervision of Dr. Shweta Jain. My research explores mathematical and algorithmic questions at the intersection of computer science and economics.</p>
+        <div class="hero-links">
+          <a class="primary" href="Napendra_Solanki_CV.pdf" download>Download CV ↓</a>
+          <a href="https://scholar.google.com/citations?user=D21LlhQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="https://dblp.org/pid/215/3847.html" target="_blank" rel="noopener">DBLP ↗</a>
+          <a href="https://orcid.org/0000-0001-8755-3211" target="_blank" rel="noopener">ORCID ↗</a>
+          <a href="mailto:napendra.21csz0001@iitrpr.ac.in">Email ↗</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="portrait-frame"><img src="portrait.jpg" width="750" height="1000" alt="Napendra Solanki in a research office"></div>
+        <figcaption>Ph.D. thesis submitted · IIT Ropar</figcaption>
+      </figure>
+    </div>
+
+    <section id="news" aria-labelledby="news-heading">
+      <h2 id="news-heading">Recent updates</h2>
+      <ul class="news-list">
+        <li><time datetime="2026-12">Dec 2026</time><span>Submitted my doctoral thesis at <strong>IIT Ropar</strong>.</span></li>
+        <li><span class="date">AAMAS 2027</span><span>Our paper on the price of fairness under conflict constraints has been accepted as a <strong>full paper in Findings of AAMAS 2027</strong>.</span></li>
+        <li><span class="date">2027</span><span>Serving on the program committees of <strong>ECAI 2027</strong> and <strong>WSDM 2027</strong>.</span></li>
+        <li><time datetime="2026">2026</time><span>Our work on shared resource allocation with bounded conflicts appeared at <strong>PAKDD 2026</strong>.</span></li>
+        <li><time datetime="2026">2026</time><span>Our sequenced group trip planning paper appeared in the <strong>ACM Journal on Autonomous Transportation Systems</strong>.</span></li>
+      </ul>
+    </section>
+
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
+      <p class="section-intro">My broad interests are theoretical computer science, computational social choice, and approximation algorithms. I am especially interested in understanding the interplay between fairness and efficiency in algorithmic decision-making.</p>
+      <div class="research-grid">
+        <article class="research-item">
+          <h3>Computational social choice</h3>
+          <p>Fair division, resource allocation, and fairness–efficiency trade-offs in multiagent systems.</p>
+        </article>
+        <article class="research-item">
+          <h3>Approximation algorithms</h3>
+          <p>Algorithmic guarantees, tractability, and the price of fairness in constrained optimization problems.</p>
+        </article>
+        <article class="research-item">
+          <h3>Theoretical computer science</h3>
+          <p>Graph-theoretic models of conflicts, routing, and allocation; structural and algorithmic properties of restricted graph classes.</p>
+        </article>
+      </div>
+      <article class="thesis">
+        <p class="status">Doctoral thesis · Submitted</p>
+        <h3>Fair and Efficient Algorithms for Routing and Allocation under Graph Constraints</h3>
+        <p>Indian Institute of Technology Ropar · Advisor: Dr. Shweta Jain</p>
+        <p style="margin-top:10px">The thesis studies fair sequenced group trip planning, shared resource allocation with bounded conflicts, and the welfare cost of fairness and maximality for the allocation of indivisible goods under conflict constraints.</p>
+      </article>
+    </section>
+
+    <section id="publications" aria-labelledby="publications-heading">
+      <div class="section-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <a href="https://scholar.google.com/citations?user=D21LlhQAAAAJ" target="_blank" rel="noopener">Google Scholar profile ↗</a>
+      </div>
+      <div class="filters" aria-label="Filter publications" hidden>
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="journal" aria-pressed="false">Journal</button>
+        <button class="filter" type="button" data-filter="conference" aria-pressed="false">Conference</button>
+        <button class="filter" type="button" data-filter="chapter" aria-pressed="false">Book chapter</button>
+        <span id="pub-status" class="sr-only" aria-live="polite"></span>
+      </div>
+      <article class="publication" data-kind="conference">
+        <span class="pub-year">2027</span>
+        <div>
+          <h3 class="pub-title">Price of Fairness for Two Agents under Conflict Constraints</h3>
+          <p class="authors"><strong>Napendra Solanki</strong>, Shweta Jain, and Rohit Vaish</p>
+          <p class="venue"><em>26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</em> · Accepted full paper, Findings.</p>
+        </div>
+      </article>
+      <article class="publication" data-kind="journal">
+        <span class="pub-year">2026</span>
+        <div>
+          <h3 class="pub-title">Fair and Efficient Algorithms for Sequenced Group Trip Planning Query Problem</h3>
+          <p class="authors"><strong>Napendra Solanki</strong>, Shweta Jain, Suman Banerjee, and Yayathi Pavan Kumar S.</p>
+          <p class="venue"><em>ACM Journal on Autonomous Transportation Systems</em>, 2026.</p>
+          <div class="pub-links"><a href="https://doi.org/10.1145/3820905" target="_blank" rel="noopener">DOI ↗</a></div>
+          <details class="bib"><summary>BibTeX</summary><pre>@article{solanki2026fair,
+  title = {Fair and Efficient Algorithms for Sequenced Group Trip Planning Query Problem},
+  author = {Solanki, Napendra and Jain, Shweta and Banerjee, Suman and S., Yayathi Pavan Kumar},
+  journal = {ACM Journal on Autonomous Transportation Systems},
+  year = {2026},
+  doi = {10.1145/3820905}
+}</pre><div class="bib-actions"><button class="bib-btn" type="button" hidden>Copy BibTeX</button><span class="copy-status" aria-live="polite"></span></div></details>
+        </div>
+      </article>
+      <article class="publication" data-kind="conference">
+        <span class="pub-year">2026</span>
+        <div>
+          <h3 class="pub-title">Allocation of Shared Resources with Bounded Conflicts Over Unit and Laminar Interval Graphs</h3>
+          <p class="authors"><strong>Napendra Solanki</strong>, Sushmita Gupta, and Shweta Jain</p>
+          <p class="venue"><em>Proceedings of the 30th Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD 2026)</em>, LNCS 16599, pp. 54–67.</p>
+          <div class="pub-links"><a href="https://doi.org/10.1007/978-981-92-1465-5_5" target="_blank" rel="noopener">DOI ↗</a></div>
+          <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{solanki2026allocation,
+  title = {Allocation of Shared Resources with Bounded Conflicts Over Unit and Laminar Interval Graphs},
+  author = {Solanki, Napendra and Gupta, Sushmita and Jain, Shweta},
+  booktitle = {Advances in Knowledge Discovery and Data Mining (PAKDD 2026)},
+  series = {Lecture Notes in Computer Science},
+  volume = {16599},
+  pages = {54--67},
+  publisher = {Springer},
+  year = {2026},
+  doi = {10.1007/978-981-92-1465-5_5}
+}</pre><div class="bib-actions"><button class="bib-btn" type="button" hidden>Copy BibTeX</button><span class="copy-status" aria-live="polite"></span></div></details>
+        </div>
+      </article>
+      <article class="publication" data-kind="conference">
+        <span class="pub-year">2023</span>
+        <div>
+          <h3 class="pub-title">Fairness Driven Efficient Algorithms for Sequenced Group Trip Planning Query Problem</h3>
+          <p class="authors"><strong>Napendra Solanki</strong>, Shweta Jain, Suman Banerjee, and Yayathi Pavan Kumar S.</p>
+          <p class="venue"><em>Proceedings of the 22nd International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2023)</em>, pp. 86–94.</p>
+          <div class="pub-links"><a href="https://www.ifaamas.org/Proceedings/aamas2023/pdfs/p86.pdf" target="_blank" rel="noopener">Paper (PDF) ↗</a></div>
+          <details class="bib"><summary>BibTeX</summary><pre>@inproceedings{solanki2023fairness,
+  title = {Fairness Driven Efficient Algorithms for Sequenced Group Trip Planning Query Problem},
+  author = {Solanki, Napendra and Jain, Shweta and Banerjee, Suman and S., Yayathi Pavan Kumar},
+  booktitle = {Proceedings of the 22nd International Conference on Autonomous Agents and Multiagent Systems},
+  pages = {86--94},
+  year = {2023},
+  url = {https://www.ifaamas.org/Proceedings/aamas2023/pdfs/p86.pdf}
+}</pre><div class="bib-actions"><button class="bib-btn" type="button" hidden>Copy BibTeX</button><span class="copy-status" aria-live="polite"></span></div></details>
+        </div>
+      </article>
+      <article class="publication" data-kind="chapter">
+        <span class="pub-year">2022</span>
+        <div>
+          <h3 class="pub-title">Rederiving the Upper Bound for Halving Edges Using Cardano's Formula</h3>
+          <p class="authors"><strong>Napendra Solanki</strong>, Pintu Chauhan, and Manjish Pal</p>
+          <p class="venue"><em>Soft Computing: Theories and Applications (SoCTA 2020)</em>, Springer, pp. 243–249, 2022. Best Student Paper Award (2020).</p>
+          <div class="pub-links"><a href="https://doi.org/10.1007/978-981-16-1740-9_21" target="_blank" rel="noopener">DOI ↗</a></div>
+          <details class="bib"><summary>BibTeX</summary><pre>@incollection{solanki2022rederiving,
+  title = {Rederiving the Upper Bound for Halving Edges Using Cardano's Formula},
+  author = {Solanki, Napendra and Chauhan, Pintu and Pal, Manjish},
+  booktitle = {Soft Computing: Theories and Applications},
+  publisher = {Springer},
+  pages = {243--249},
+  year = {2022},
+  doi = {10.1007/978-981-16-1740-9_21}
+}</pre><div class="bib-actions"><button class="bib-btn" type="button" hidden>Copy BibTeX</button><span class="copy-status" aria-live="polite"></span></div></details>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience &amp; education</h2>
+      <div class="two-column">
+        <div>
+          <h3 class="subhead">Research appointments</h3>
+          <ul class="entries">
+            <li class="entry"><span class="date">Current</span><div><h3>Research Intern</h3><p>Indian Institute of Technology Gandhinagar</p><p>Host: Dr. Manisha Padala</p></div></li>
+            <li class="entry"><span class="date">2025–2026</span><div><h3>Visiting Research Scholar</h3><p>Department of CSE, IIT Delhi</p><p>Host: Dr. Rohit Vaish</p></div></li>
+            <li class="entry"><span class="date">2024–2025</span><div><h3>Visiting Research Scholar</h3><p>Theoretical Computer Science, IMSc Chennai</p><p>Host: Dr. Sushmita Gupta</p></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="subhead">Education</h3>
+          <ul class="entries">
+            <li class="entry"><span class="date">2021–Present</span><div><h3>Ph.D. in Computer Science and Engineering</h3><p>IIT Ropar · Thesis submitted</p><p>Advisor: Dr. Shweta Jain</p></div></li>
+            <li class="entry"><span class="date">2017–2019</span><div><h3>M.Tech. in Computer Science and Engineering</h3><p>NIT Meghalaya</p><p>Thesis: Improved Upper Bound of Planar K-Set Problem</p></div></li>
+            <li class="entry"><span class="date">2012–2016</span><div><h3>B.Tech. in Computer Science and Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" aria-labelledby="teaching-heading">
+      <h2 id="teaching-heading">Teaching</h2>
+      <div class="teaching-top">
+        <article class="entry"><span class="date">2019–2021</span><h3>Assistant Professor</h3><p>Department of Computer Science and Engineering, Parul University, Vadodara.</p></article>
+        <article class="entry"><span class="date">Doctoral studies</span><h3>Teaching Assistant</h3><p>IIT Ropar · Teaching-assistant experience across more than seven semesters.</p></article>
+      </div>
+      <h3 class="small-heading">Teaching areas</h3>
+      <ul class="tags">
+        <li>Data Structures and Algorithms</li><li>Design and Analysis of Algorithms</li><li>Graph Theory</li><li>Discrete Mathematics</li>
+        <li>Theory of Automata</li><li>Compiler Design</li><li>Linear Algebra</li><li>Probability</li>
+        <li>Computational Social Choice</li><li>Algorithmic Game Theory</li><li>Fair Division</li>
+      </ul>
+    </section>
+
+    <section id="service" aria-labelledby="service-heading">
+      <h2 id="service-heading">Academic service</h2>
+      <ul class="entries">
+        <li class="entry"><span class="date">2027</span><div><h3>Program Committee Member</h3><p>European Conference on Artificial Intelligence (ECAI 2027)</p></div></li>
+        <li class="entry"><span class="date">2027</span><div><h3>Program Committee Member</h3><p>ACM International Conference on Web Search and Data Mining (WSDM 2027), Hong Kong</p></div></li>
+        <li class="entry"><span class="date">2026</span><div><h3>Session Chair</h3><p>Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD 2026), Hong Kong</p></div></li>
+        <li class="entry"><span class="date">2023</span><div><h3>Conference Volunteer</h3><p>International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2023), London</p></div></li>
+      </ul>
+    </section>
+
+    <section id="awards" aria-labelledby="awards-heading">
+      <h2 id="awards-heading">Honors &amp; awards</h2>
+      <ul class="entries">
+        <li class="entry"><span class="date">2026</span><div><h3>Institute Student Travel Grant</h3><p>PAKDD 2026, Hong Kong</p></div></li>
+        <li class="entry"><span class="date">2023</span><div><h3>Google Research Travel Grant, Microsoft Research Travel Grant, and AAMAS Student Fellowship</h3><p>AAMAS 2023, London</p></div></li>
+        <li class="entry"><span class="date">2022</span><div><h3>IndoML Fellowship</h3><p>IndoML Workshop, IIT Gandhinagar</p></div></li>
+        <li class="entry"><span class="date">2020</span><div><h3>Best Student Paper Award</h3><p>Soft Computing: Theories and Applications (SoCTA 2020)</p></div></li>
+        <li class="entry"><span class="date">2017–2019</span><div><h3>MHRD Scholarship</h3><p>During M.Tech., NIT Meghalaya</p></div></li>
+        <li class="entry"><span class="date">2017, 2018, 2019</span><div><h3>GATE qualified</h3><p>Graduate Aptitude Test in Engineering</p></div></li>
+      </ul>
+      <h3 class="small-heading">Beyond academia</h3>
+      <p style="color:var(--muted);font-size:.94rem;margin:7px 0">I enjoy Olympic weightlifting and powerlifting, and have competed in institute and inter-IIT sports meets.</p>
+      <ul class="sports-list">
+        <li>Bronze, Olympic Weightlifting — Inter IIT Sports Meet, IIT Tirupati (2025).</li>
+        <li>Silver, Olympic Weightlifting — Annual Sports Fest, IIT Roorkee (2025).</li>
+        <li>Fourth place, Olympic Weightlifting — Inter IIT Sports Meet, IIT Indore (2024).</li>
+        <li>Gold, weightlifting — AAROHAN (2024); gold, powerlifting — IYSC (2022 and 2023).</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="contact-title">Contact</h2>
+      <div class="contact-grid">
+        <div><p>For academic correspondence and research collaboration:</p><a href="mailto:napendra.21csz0001@iitrpr.ac.in">napendra.21csz0001@iitrpr.ac.in</a></div>
+        <div class="contact-links">
+          <a href="https://scholar.google.com/citations?user=D21LlhQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+          <a href="https://dblp.org/pid/215/3847.html" target="_blank" rel="noopener">DBLP ↗</a>
+          <a href="https://orcid.org/0000-0001-8755-3211" target="_blank" rel="noopener">ORCID ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container"><span>© 2026 Napendra Solanki</span><span>Last updated: December 2026 · <a href="#home">Back to top ↑</a></span></div></footer>
+  <script>
+    document.body.classList.add('js');
+    const root=document.documentElement;
+    const themeButton=document.querySelector('.theme');
+    const systemDark=window.matchMedia('(prefers-color-scheme: dark)');
+    const currentDark=()=>root.dataset.theme?root.dataset.theme==='dark':systemDark.matches;
+    function showTheme(){const dark=currentDark();themeButton.textContent=dark?'☀':'☾';const label='Switch to '+(dark?'light':'dark')+' mode';themeButton.setAttribute('aria-label',label);themeButton.title=label}
+    themeButton.hidden=false;showTheme();
+    themeButton.addEventListener('click',()=>{root.dataset.theme=currentDark()?'light':'dark';try{localStorage.setItem('ns-theme',root.dataset.theme)}catch{}showTheme()});
+    if(systemDark.addEventListener)systemDark.addEventListener('change',showTheme);
+    const nav=document.querySelector('nav');const toggle=document.querySelector('.menu-toggle');
+    function menu(open){nav.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'Close':'Menu'}
+    toggle.addEventListener('click',()=>menu(!nav.classList.contains('open')));
+    nav.addEventListener('click',event=>{if(event.target.closest('a'))menu(false)});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){menu(false);toggle.focus()}});
+    document.addEventListener('click',event=>{if(nav.classList.contains('open')&&!event.target.closest('.nav-controls'))menu(false)});
+    const list=document.querySelector('.filters'),buttons=[...document.querySelectorAll('.filter')],pubs=[...document.querySelectorAll('.publication')];
+    list.hidden=false;
+    buttons.forEach(btn=>btn.addEventListener('click',()=>{const filter=btn.dataset.filter;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));let count=0;pubs.forEach(pub=>{pub.hidden=filter!=='all'&&pub.dataset.kind!==filter;if(!pub.hidden)count++});document.querySelector('#pub-status').textContent=count+' publication'+(count===1?'':'s')+' shown'}));
+    document.querySelectorAll('.bib-btn').forEach(btn=>{btn.hidden=false;btn.addEventListener('click',async()=>{const details=btn.closest('details'),value=details.querySelector('pre').innerText,status=details.querySelector('.copy-status');try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value)}else{const t=document.createElement('textarea');t.value=value;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok)throw new Error('Copy not supported')}status.textContent='Copied.'}catch{status.textContent='Select and copy the citation above.'}})});
+    if('IntersectionObserver' in window){const links=[...nav.querySelectorAll('a[href^="#"]')];const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){links.forEach(link=>{if(link.getAttribute('href')==='#'+entry.target.id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')});break}}},{rootMargin:'-110px 0px -65% 0px'});links.forEach(link=>{const target=document.querySelector(link.getAttribute('href'));if(target)observer.observe(target)})}
+  </script>
+</body>
+</html>
