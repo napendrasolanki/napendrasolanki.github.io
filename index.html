@@ -96,7 +96,7 @@
     .two-column h3.subhead{font-size:1.1rem;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:4px}
     .tags{display:flex;gap:7px;flex-wrap:wrap;list-style:none;margin:15px 0 0;padding:0}
     .tags li{font-size:.84rem;border:1px solid var(--line);background:var(--surface);padding:4px 9px;border-radius:4px}
-    .teaching-top{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .teaching-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
     .teaching-top .entry{display:block;border:0;padding:0}
     .teaching-top .entry .date{display:block;margin-bottom:4px}
     .small-heading{font-size:.92rem;color:var(--heading);margin:28px 0 0}
@@ -111,10 +111,6 @@
     .contact-title{margin-bottom:16px}
     .contact-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
     .email-addresses{display:flex;flex-direction:column;gap:5px;overflow-wrap:anywhere}
-    .visit-counter{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
-    .visit-counter img{display:block;height:20px;width:auto;max-width:100%}
-    .visit-counter a{display:inline-flex;align-items:center;gap:6px}
-    .visit-counter-note{font-size:.78rem;color:var(--muted)}
     footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.8rem}
     footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap;border:0}
@@ -200,7 +196,7 @@
           <h1>Napendra Solanki</h1>
           <p class="field">Theoretical Computer Science · Computational Social Choice · Approximation Algorithms</p>
         </div>
-        <p class="bio">I am a research intern at the Indian Institute of Technology Gandhinagar, hosted by Dr. Manisha Padala. I have submitted my Ph.D. thesis in Computer Science and Engineering at IIT Ropar under the supervision of Dr. Shweta Jain. My research explores mathematical and algorithmic questions at the intersection of computer science and economics.</p>
+        <p class="bio">I am a research intern at the Indian Institute of Technology Gandhinagar, hosted by <a href="https://sites.google.com/view/manishapadala/home" target="_blank" rel="noopener noreferrer">Dr. Manisha Padala</a>. I have submitted my Ph.D. thesis in Computer Science and Engineering at IIT Ropar under the supervision of <a href="https://sites.google.com/site/shwetajainiisc/home" target="_blank" rel="noopener noreferrer">Dr. Shweta Jain</a>. My research explores mathematical and algorithmic questions at the intersection of computer science and economics.</p>
         <div class="hero-links">
           <a class="primary" href="Napendra_Solanki_CV.pdf" download>Download CV ↓</a>
           <a href="https://scholar.google.com/citations?user=D21LlhQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
@@ -218,7 +214,7 @@
     <section id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">Recent updates</h2>
       <ul class="news-list">
-        <li><time datetime="2026">2026</time><span>Joined <strong>IIT Gandhinagar</strong> as a research intern, hosted by Dr. Manisha Padala.</span></li>
+        <li><time datetime="2026">2026</time><span>Joined <strong>IIT Gandhinagar</strong> as a research intern, hosted by <a href="https://sites.google.com/view/manishapadala/home" target="_blank" rel="noopener noreferrer">Dr. Manisha Padala</a>.</span></li>
         <li><time datetime="2026-12">Dec 2026</time><span>Submitted my doctoral thesis at <strong>IIT Ropar</strong>.</span></li>
         <li><span class="date">AAMAS 2027</span><span>Our paper on the price of fairness under conflict constraints has been accepted as a <strong>full paper in Findings of AAMAS 2027</strong>.</span></li>
         <li><span class="date">2027</span><span>Serving on the program committees of <strong>ECAI 2027</strong> and <strong>WSDM 2027</strong>.</span></li>
@@ -247,7 +243,7 @@
       <article class="thesis">
         <p class="status">Doctoral thesis · Submitted</p>
         <h3>Fair and Efficient Algorithms for Routing and Allocation under Graph Constraints</h3>
-        <p>Indian Institute of Technology Ropar · Advisor: Dr. Shweta Jain</p>
+        <p>Indian Institute of Technology Ropar · Advisor: <a href="https://sites.google.com/site/shwetajainiisc/home" target="_blank" rel="noopener noreferrer">Dr. Shweta Jain</a></p>
         <p style="margin-top:10px">The thesis studies fair sequenced group trip planning, shared resource allocation with bounded conflicts, and the welfare cost of fairness and maximality for the allocation of indivisible goods under conflict constraints.</p>
       </article>
     </section>
@@ -360,7 +356,7 @@
         <div>
           <h3 class="subhead">Research appointments</h3>
           <ul class="entries">
-            <li class="entry"><span class="date">Current</span><div><h3>Research Intern</h3><p>Indian Institute of Technology Gandhinagar</p><p>Host: Dr. Manisha Padala</p></div></li>
+            <li class="entry"><span class="date">Current</span><div><h3>Research Intern</h3><p>Indian Institute of Technology Gandhinagar</p><p>Host: <a href="https://sites.google.com/view/manishapadala/home" target="_blank" rel="noopener noreferrer">Dr. Manisha Padala</a></p></div></li>
             <li class="entry"><span class="date">2025–2026</span><div><h3>Visiting Research Scholar</h3><p>Department of CSE, IIT Delhi</p><p>Host: Dr. Rohit Vaish</p></div></li>
             <li class="entry"><span class="date">2024–2025</span><div><h3>Visiting Research Scholar</h3><p>Theoretical Computer Science, IMSc Chennai</p><p>Host: Dr. Sushmita Gupta</p></div></li>
           </ul>
@@ -368,7 +364,7 @@
         <div>
           <h3 class="subhead">Education</h3>
           <ul class="entries">
-            <li class="entry"><span class="date">2021–Present</span><div><h3>Ph.D. in Computer Science and Engineering</h3><p>IIT Ropar · Thesis submitted</p><p>Advisor: Dr. Shweta Jain</p></div></li>
+            <li class="entry"><span class="date">2021–Present</span><div><h3>Ph.D. in Computer Science and Engineering</h3><p>IIT Ropar · Thesis submitted</p><p>Advisor: <a href="https://sites.google.com/site/shwetajainiisc/home" target="_blank" rel="noopener noreferrer">Dr. Shweta Jain</a></p></div></li>
             <li class="entry"><span class="date">2017–2019</span><div><h3>M.Tech. in Computer Science and Engineering</h3><p>NIT Meghalaya</p><p>Thesis: Improved Upper Bound of Planar K-Set Problem</p></div></li>
             <li class="entry"><span class="date">2012–2016</span><div><h3>B.Tech. in Computer Science and Engineering</h3><p>Dr. A.P.J. Abdul Kalam Technical University</p></div></li>
           </ul>
@@ -381,6 +377,7 @@
       <div class="teaching-top">
         <article class="entry"><span class="date">2019–2021</span><h3>Assistant Professor</h3><p>Department of Computer Science and Engineering, Parul University, Vadodara.</p></article>
         <article class="entry"><span class="date">Doctoral studies</span><h3>Teaching Assistant</h3><p>IIT Ropar · Teaching-assistant experience across more than seven semesters.</p></article>
+        <article class="entry"><span class="date">2017–2019</span><h3>Teaching Assistant</h3><p>National Institute of Technology Meghalaya (NIT Meghalaya).</p></article>
       </div>
       <h3 class="small-heading">Teaching areas</h3>
       <ul class="tags">
@@ -441,38 +438,11 @@
   <footer>
     <div class="container">
       <span>© 2026 Napendra Solanki</span>
-      <span class="visit-counter">
-        <a id="visit-statistics" href="https://hits.sh/napendrasolanki.github.io/" target="_blank" rel="noopener noreferrer" title="Page-view statistics; not a count of unique individuals">
-          <span id="visit-placeholder">Page-view statistics</span>
-          <img id="visit-badge" alt="Total page views" height="20" referrerpolicy="no-referrer" hidden>
-        </a>
-        <span id="visit-note" class="visit-counter-note" hidden></span>
-      </span>
       <span>Last updated: December 2026 · <a href="#home">Back to top ↑</a></span>
     </div>
   </footer>
   <script>
     document.body.classList.add('js');
-    // Count badge loads, not unique people. On any device, ?count=off opts out
-    // locally (before requesting the badge); ?count=on enables it again.
-    const countQuery=new URLSearchParams(location.search).get('count');
-    let skipCount=countQuery==='off';
-    try{
-      if(countQuery==='off')localStorage.setItem('ns-count-disabled','1');
-      if(countQuery==='on')localStorage.removeItem('ns-count-disabled');
-      skipCount=skipCount||localStorage.getItem('ns-count-disabled')==='1';
-    }catch{}
-    const visitBadge=document.getElementById('visit-badge');
-    const visitPlaceholder=document.getElementById('visit-placeholder');
-    const visitNote=document.getElementById('visit-note');
-    if(skipCount){
-      visitNote.textContent='Counting disabled on this browser';
-      visitNote.hidden=false;
-    }else{
-      visitBadge.addEventListener('load',()=>{visitBadge.hidden=false;visitPlaceholder.hidden=true});
-      visitBadge.addEventListener('error',()=>{visitBadge.hidden=true;visitPlaceholder.textContent='Page-view statistics'});
-      visitBadge.src='https://hits.sh/napendrasolanki.github.io.svg?label=Page%20views&color=245b67&labelColor=47565b&style=flat';
-    }
     const root=document.documentElement;
     const themeButton=document.querySelector('.theme');
     const systemDark=window.matchMedia('(prefers-color-scheme: dark)');
