@@ -10,6 +10,7 @@
   <title>Napendra Solanki | Academic Homepage</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
+    @font-face{font-family:Caveat;src:url("Caveat-Regular.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
     :root{color-scheme:light;--bg:#fcfcfa;--surface:#f3f5f3;--text:#202c33;--muted:#59666c;--heading:#172d39;--accent:#245b67;--line:#d9dedb;--focus:#20677d;--nav:rgba(252,252,250,.96);--shadow:0 12px 36px rgba(28,49,52,.08)}
     :root[data-theme="dark"]{color-scheme:dark;--bg:#172127;--surface:#202e35;--text:#e5eaea;--muted:#b0bec1;--heading:#f3f6f2;--accent:#9bced4;--line:#3c4c52;--focus:#9bced4;--nav:rgba(23,33,39,.96);--shadow:0 12px 36px rgba(0,0,0,.24)}
     @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#172127;--surface:#202e35;--text:#e5eaea;--muted:#b0bec1;--heading:#f3f6f2;--accent:#9bced4;--line:#3c4c52;--focus:#9bced4;--nav:rgba(23,33,39,.96);--shadow:0 12px 36px rgba(0,0,0,.24)}}
@@ -18,7 +19,7 @@
     html{scroll-behavior:smooth;scroll-padding-top:94px}
     body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15.5px;line-height:1.7;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
     h1,h2,h3,p{margin-top:0} h1,h2{font-family:Georgia,"Times New Roman",serif;color:var(--heading);font-weight:500;line-height:1.13;letter-spacing:-.035em}
-    h1{font-size:clamp(2.9rem,5.7vw,4.9rem);margin:12px 0 16px}
+    h1{font-family:Caveat,"Segoe Script","Bradley Hand",cursive;font-size:clamp(3.3rem,6.3vw,5.4rem);font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:12px 0 16px}
     h2{font-size:clamp(1.95rem,3.2vw,2.7rem);margin-bottom:24px}
     h3{color:var(--heading);font-size:1rem;line-height:1.45;margin-bottom:7px;font-weight:650}
     a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
@@ -31,7 +32,7 @@
     .skip:focus{top:12px}
     .site-head{position:sticky;z-index:3;top:0;background:var(--nav);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
     .nav-inner{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .wordmark{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.025em;font-size:1.25rem;color:var(--heading);text-decoration:none;white-space:nowrap}
+    .wordmark{font-family:Caveat,"Segoe Script","Bradley Hand",cursive;font-weight:400;letter-spacing:-.025em;font-size:1.85rem;color:var(--heading);text-decoration:none;white-space:nowrap}
     .nav-controls{display:flex;align-items:center;gap:21px}
     nav{display:flex;align-items:center;gap:23px}
     nav a{font-size:.86rem;font-weight:530;color:var(--muted);text-decoration:none;white-space:nowrap}
@@ -50,9 +51,8 @@
     .hero-links .primary{border:1px solid var(--accent);border-radius:5px;padding:8px 13px;color:var(--bg);background:var(--accent);text-decoration:none}
     .hero-links .primary:hover{opacity:.88}
     .portrait{margin:0;position:relative;align-self:center}
-    .portrait-frame{overflow:hidden;border-radius:7px;border:1px solid var(--line);box-shadow:var(--shadow);height:300px}
-    .portrait img{display:block;width:100%;height:auto;transform:scale(1.5);transform-origin:55% 13%}
-    .portrait figcaption{margin-top:10px;color:var(--muted);font-size:.82rem;line-height:1.5;text-align:center}
+    .portrait-frame{overflow:hidden;border-radius:7px;border:1px solid var(--line);box-shadow:var(--shadow);height:340px}
+    .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
     section{padding-block:42px;border-top:1px solid var(--line)}
     .section-intro{color:var(--muted);max-width:760px;margin-bottom:25px}
     .news-list{list-style:none;margin:0;padding:0}
@@ -102,24 +102,32 @@
     .small-heading{font-size:.92rem;color:var(--heading);margin:28px 0 0}
     .sports-list{padding-left:18px;margin:0;color:var(--muted);font-size:.94rem}
     .sports-list li{margin:7px 0}
+    .manuscript-list{list-style:none;margin:0;padding:0}
+    .manuscript-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:1rem;color:var(--heading);font-weight:550}
+    .manuscript-list li:last-child{border-bottom:1px solid var(--line)}
     .contact{padding-block:42px 52px}
     .contact-grid{display:flex;align-items:baseline;justify-content:space-between;gap:28px;flex-wrap:wrap}
     .contact p{color:var(--muted);margin:0 0 9px}
     .contact-title{margin-bottom:16px}
     .contact-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
+    .email-addresses{display:flex;flex-direction:column;gap:5px;overflow-wrap:anywhere}
+    .visit-counter{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+    .visit-counter img{display:block;height:20px;width:auto;max-width:100%}
+    .visit-counter a{display:inline-flex;align-items:center;gap:6px}
+    .visit-counter-note{font-size:.78rem;color:var(--muted)}
     footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.8rem}
     footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap;border:0}
     @media(max-width:980px){
       .container{width:calc(100% - 56px)}
       nav{gap:15px}.nav-controls{gap:12px}.hero{gap:38px;grid-template-columns:minmax(0,1fr) 235px;padding-block:56px 46px}
-      .portrait-frame{height:270px}
+      .portrait-frame{height:310px}
     }
     @media(max-width:760px){
       html{scroll-padding-top:76px}
       .container{width:calc(100% - 36px)}
       .nav-inner{min-height:60px;gap:10px;flex-wrap:wrap}
-      .wordmark{font-size:1.12rem}
+      .wordmark{font-size:1.6rem}
       .nav-controls{gap:8px}
       .js .menu-toggle{display:inline-flex}
       nav{position:absolute;top:100%;left:0;right:0;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--bg);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;box-shadow:var(--shadow)}
@@ -128,7 +136,7 @@
       body:not(.js) .site-head{position:static}
       body:not(.js) nav{position:static;width:100%;box-shadow:none;padding:0 0 10px;grid-template-columns:repeat(3,minmax(0,1fr))}
       .hero{grid-template-columns:minmax(0,1fr) 116px;gap:20px;padding-block:34px 32px;align-items:start}
-      h1{font-size:clamp(2.25rem,8vw,3.8rem);margin:8px 0 10px}
+      h1{font-size:clamp(2.4rem,9vw,4rem);margin:8px 0 10px}
       .hero .role{font-size:.7rem;letter-spacing:.025em}
       .hero .field{font-size:1.04rem;margin-bottom:12px}
       .hero .bio{grid-column:1/-1;font-size:.94rem}
@@ -138,7 +146,6 @@
       .hero-links{grid-column:1/-1;grid-row:3;gap:11px 16px}
       .portrait{grid-row:1;grid-column:2;align-self:center}
       .portrait-frame{height:146px}
-      .portrait figcaption{display:none}
       section{padding-block:31px}
       h2{margin-bottom:19px}
       .research-grid{grid-template-columns:1fr;gap:18px}
@@ -151,12 +158,12 @@
       .contact{padding-bottom:32px}
       .section-heading>a{margin-bottom:16px}
     }
-    @media(max-width:360px){.hero{grid-template-columns:minmax(0,1fr) 96px;gap:14px}.portrait-frame{height:125px}.wordmark{font-size:1rem}.news-list li,.entry,.two-column .entry{grid-template-columns:83px 1fr;gap:10px}}
+    @media(max-width:360px){.hero{grid-template-columns:minmax(0,1fr) 96px;gap:14px}.portrait-frame{height:125px}.wordmark{font-size:1.45rem}.news-list li,.entry,.two-column .entry{grid-template-columns:83px 1fr;gap:10px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     @media print{
       :root{--bg:#fff;--text:#222;--heading:#111;--muted:#444;--accent:#244650;--line:#aaa;--surface:#f7f7f7}
       body{font-size:11pt}.container{width:100%;max-width:none}.site-head,.filters,.bib,.hero-links,.contact-links,footer{display:none!important}
-      .hero{padding-block:10px 20px;grid-template-columns:1fr 120px;gap:25px}.portrait-frame{height:145px;box-shadow:none}.portrait figcaption{display:none}
+      .hero{padding-block:10px 20px;grid-template-columns:1fr 120px;gap:25px}.portrait-frame{height:145px;box-shadow:none}
       h1{font-size:30pt}h2{font-size:20pt}.publication[hidden]{display:grid}section{padding-block:18px}.publication,.entry,.research-item,.thesis{break-inside:avoid}
       a{text-decoration:none;color:#222}
     }
@@ -199,12 +206,12 @@
           <a href="https://scholar.google.com/citations?user=D21LlhQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
           <a href="https://dblp.org/pid/215/3847.html" target="_blank" rel="noopener">DBLP ↗</a>
           <a href="https://orcid.org/0000-0001-8755-3211" target="_blank" rel="noopener">ORCID ↗</a>
-          <a href="mailto:napendra.21csz0001@iitrpr.ac.in">Email ↗</a>
+          <a href="mailto:napendra.21csz0001@iitrpr.ac.in">Institute email ↗</a>
+          <a href="mailto:napendrasinghrajput@gmail.com">Gmail ↗</a>
         </div>
       </div>
       <figure class="portrait">
-        <div class="portrait-frame"><img src="portrait.jpg" width="750" height="1000" alt="Napendra Solanki in a research office"></div>
-        <figcaption>Ph.D. thesis submitted · IIT Ropar</figcaption>
+        <div class="portrait-frame"><img src="portrait.webp" width="1365" height="2048" alt="Portrait of Napendra Solanki"></div>
       </figure>
     </div>
 
@@ -337,6 +344,15 @@
       </article>
     </section>
 
+    <section id="manuscripts" aria-labelledby="manuscripts-heading">
+      <h2 id="manuscripts-heading">Working manuscripts</h2>
+      <ul class="manuscript-list">
+        <li>Fair and Efficient Allocation of Conflicting Items</li>
+        <li>Shared Resource Allocation with Bounded Conflicts Over General Interval Graphs</li>
+        <li>Fair and Efficient Allocation of Upcoming Items</li>
+      </ul>
+    </section>
+
     <section id="experience" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Experience &amp; education</h2>
       <div class="two-column">
@@ -406,7 +422,13 @@
     <section id="contact" class="contact" aria-labelledby="contact-heading">
       <h2 id="contact-heading" class="contact-title">Contact</h2>
       <div class="contact-grid">
-        <div><p>For academic correspondence and research collaboration:</p><a href="mailto:napendra.21csz0001@iitrpr.ac.in">napendra.21csz0001@iitrpr.ac.in</a></div>
+        <div>
+          <p>For academic correspondence and research collaboration:</p>
+          <div class="email-addresses">
+            <a href="mailto:napendra.21csz0001@iitrpr.ac.in">napendra.21csz0001@iitrpr.ac.in</a>
+            <a href="mailto:napendrasinghrajput@gmail.com">napendrasinghrajput@gmail.com</a>
+          </div>
+        </div>
         <div class="contact-links">
           <a href="https://scholar.google.com/citations?user=D21LlhQAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
           <a href="https://dblp.org/pid/215/3847.html" target="_blank" rel="noopener">DBLP ↗</a>
@@ -415,9 +437,41 @@
       </div>
     </section>
   </main>
-  <footer><div class="container"><span>© 2026 Napendra Solanki</span><span>Last updated: December 2026 · <a href="#home">Back to top ↑</a></span></div></footer>
+  <footer>
+    <div class="container">
+      <span>© 2026 Napendra Solanki</span>
+      <span class="visit-counter">
+        <a id="visit-statistics" href="https://hits.sh/napendrasolanki.github.io/" target="_blank" rel="noopener noreferrer" title="Page-view statistics; not a count of unique individuals">
+          <span id="visit-placeholder">Page-view statistics</span>
+          <img id="visit-badge" alt="Total page views" height="20" referrerpolicy="no-referrer" hidden>
+        </a>
+        <span id="visit-note" class="visit-counter-note" hidden></span>
+      </span>
+      <span>Last updated: December 2026 · <a href="#home">Back to top ↑</a></span>
+    </div>
+  </footer>
   <script>
     document.body.classList.add('js');
+    // Count badge loads, not unique people. On any device, ?count=off opts out
+    // locally (before requesting the badge); ?count=on enables it again.
+    const countQuery=new URLSearchParams(location.search).get('count');
+    let skipCount=countQuery==='off';
+    try{
+      if(countQuery==='off')localStorage.setItem('ns-count-disabled','1');
+      if(countQuery==='on')localStorage.removeItem('ns-count-disabled');
+      skipCount=skipCount||localStorage.getItem('ns-count-disabled')==='1';
+    }catch{}
+    const visitBadge=document.getElementById('visit-badge');
+    const visitPlaceholder=document.getElementById('visit-placeholder');
+    const visitNote=document.getElementById('visit-note');
+    if(skipCount){
+      visitNote.textContent='Counting disabled on this browser';
+      visitNote.hidden=false;
+    }else{
+      visitBadge.addEventListener('load',()=>{visitBadge.hidden=false;visitPlaceholder.hidden=true});
+      visitBadge.addEventListener('error',()=>{visitBadge.hidden=true;visitPlaceholder.textContent='Page-view statistics'});
+      visitBadge.src='https://hits.sh/napendrasolanki.github.io.svg?label=Page%20views&color=245b67&labelColor=47565b&style=flat';
+    }
     const root=document.documentElement;
     const themeButton=document.querySelector('.theme');
     const systemDark=window.matchMedia('(prefers-color-scheme: dark)');
