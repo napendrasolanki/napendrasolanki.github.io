@@ -1,6 +1,6 @@
 # Napendra Solanki — Academic Website
 
-Personal academic homepage: https://napendra001.github.io/
+Personal academic homepage: https://napendrasolanki.github.io/
 
 The website uses plain HTML, CSS and JavaScript and is hosted on GitHub Pages.
 
