@@ -297,3 +297,13 @@ html[data-theme="dark"] .raised-actions a:not(.button){color:#d2e9ff;background:
 @media(max-width:760px){.raised-actions{gap:12px}.raised-actions a{padding:9px 13px;min-height:39px}.monogram{width:49px;height:38px}.monogram span{font-size:32px}}
 @media(max-width:395px){.collaborators li{padding:11px;overflow-wrap:anywhere}.raised-actions a{padding:8px 11px;font-size:.81rem}}
 @media(prefers-reduced-motion:reduce){.motion-orbit{animation:none!important}.raised-actions a{transition:none}}
+
+/* Keep the complete action row aligned on desktop, and use balanced rows on narrower screens. */
+.raised-actions{gap:10px}
+.raised-actions a{padding-inline:12px}
+@media(max-width:1240px){
+  .raised-actions{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+  .raised-actions>.button,.raised-actions>.contact-link{grid-column:span 3}
+  .raised-actions .profiles>a{grid-column:span 2}
+  .raised-actions a{white-space:normal;text-align:center;line-height:1.25;min-height:43px;padding-inline:7px;gap:5px}
+}
