@@ -13,7 +13,7 @@
   <script>
     try { const t = localStorage.getItem('ns-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t } catch {}
   </script>
-  <link rel="stylesheet" href="academic.css">
+  <link rel="stylesheet" href="academic.css?v=20261229-lens">
   <script src="academic.js" defer></script>
 </head>
 <body id="top">
@@ -46,12 +46,12 @@
     <g id="plus" opacity=".48"><path d="M-4 0H4M0-4V4"/></g>
     <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" stroke="none" fill="currentColor"/></pattern>
   </defs>
-  <circle cx="278" cy="260" r="219" opacity=".15" stroke-dasharray="2 8"/>
-  <circle cx="278" cy="260" r="186" stroke-width="1" opacity=".34"/>
-  <path d="M85 269A195 195 0 0 1 248 67M381 92A197 197 0 0 1 474 246M459 337A194 194 0 0 1 305 453" opacity=".62"/>
-  <path d="M93 291A186 186 0 0 0 238 442M270 74A186 186 0 0 1 399 119" class="aqua" stroke-width="3.3"/>
-  <circle cx="278" cy="260" r="179" fill="url(#dots)" stroke="none" opacity=".5"/>
-  <g class="motion-orbit"><circle cx="445" cy="178" r="5" fill="currentColor"/><circle cx="111" cy="342" r="5" class="aqua" fill="currentColor"/></g>
+  <g class="lens-dots" fill="none" stroke-linecap="round">
+    <circle cx="278" cy="266" r="218" stroke="currentColor" stroke-width="2.6" stroke-dasharray=".1 11" opacity=".36"/>
+    <circle cx="278" cy="266" r="209" stroke="currentColor" stroke-width="2.9" stroke-dasharray=".1 9" opacity=".56"/>
+    <circle cx="278" cy="266" r="200" class="aqua" stroke-width="2.5" stroke-dasharray=".1 8" opacity=".65"/>
+  </g>
+  <g class="motion-orbit"><circle cx="487" cy="204" r="4.3" fill="currentColor"/><circle cx="78" cy="348" r="4.3" class="aqua" fill="currentColor"/></g>
   <g opacity=".82" transform="translate(8 66)">
     <path d="M17 82 49 15l72 14-41 54-63-1 57 40 6-39-31-68 25 107M17 82l104-53" stroke-opacity=".5"/>
     <path d="M17 82 49 15l72 14-41 54-6 39" class="aqua" stroke-width="2.7"/>
@@ -63,20 +63,20 @@
     <path d="M6 -4V-38A34 34 0 0 1 35.45 13Z" class="aqua paper"/>
     <path d="M0 0 29.45 17A34 34 0 0 0 0-34Z" class="back"/>
   </g>
-  <g transform="translate(445 372)" opacity=".78">
+  <g transform="translate(453 384)" opacity=".78">
     <path d="M5 0v66h100M1 6 5 0l4 6M99 62l6 4-6 4"/>
     <path d="M9 54Q36 29 99 5" stroke-dasharray="3 5"/>
     <path d="M9 58Q33 43 99 24" class="aqua" stroke-width="2.7"/>
     <path d="M72 15v17" stroke-dasharray="2 3"/><circle cx="72" cy="15.9" r="3.4" fill="currentColor"/><circle cx="72" cy="32.4" r="3.4" class="aqua" fill="currentColor"/>
   </g>
   <g class="math" fill="currentColor" stroke="none">
-    <text x="182" y="53" transform="rotate(-8 182 53)">O(n log n)</text>
-    <text x="0" y="230" font-size="18" transform="rotate(-7 0 230)">G = (V, E)</text>
-    <text x="474" y="183" transform="rotate(8 474 183)">EF1</text>
-    <text x="15" y="396" transform="rotate(7 15 396)">Aᵢ ∩ Aⱼ = ∅</text>
+    <text x="145" y="34" transform="rotate(-8 145 34)">O(n log n)</text>
+    <text x="0" y="230" style="font-size:17px" transform="rotate(-7 0 230)">G = (V, E)</text>
+    <text x="490" y="183" transform="rotate(8 490 183)">EF1</text>
+    <text x="0" y="396" style="font-size:17px" transform="rotate(7 0 396)">Aᵢ ∩ Aⱼ = ∅</text>
     <text x="389" y="486" transform="rotate(-6 389 486)">ALG ≥ OPT / ρ</text>
   </g>
-  <g class="aqua" transform="translate(63 425) rotate(-14)" opacity=".8">
+  <g class="aqua" transform="translate(48 434) rotate(-14)" opacity=".8">
     <path d="M0 0 63 40M0 40 63 0M0 20H63" stroke-width="2.2"/>
     <path d="M0 0H63L0 20 63 40H0" stroke-dasharray="2 4" opacity=".5"/>
     <g fill="currentColor"><circle r="4" cy="0"/><circle r="4" cy="20"/><circle r="4" cy="40"/></g>
@@ -85,6 +85,9 @@
   <use href="#plus" x="20" y="300"/><use href="#plus" x="354" y="35"/><use href="#plus" x="493" y="279"/><use href="#plus" x="228" y="492"/>
 </svg>
 
+          <div class="lens-ring lens-rear" aria-hidden="true"></div>
+          <div class="lens-ring lens-middle" aria-hidden="true"></div>
+          <div class="lens-ring lens-front" aria-hidden="true"></div>
           <div class="portrait"><img src="portrait-2026.webp" fetchpriority="high" width="1488" height="2047" alt="Napendra Solanki"></div>
         </div>
         <div class="bio-block">
