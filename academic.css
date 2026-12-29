@@ -307,3 +307,38 @@ html[data-theme="dark"] .raised-actions a:not(.button){color:#d2e9ff;background:
   .raised-actions .profiles>a{grid-column:span 2}
   .raised-actions a{white-space:normal;text-align:center;line-height:1.25;min-height:43px;padding-inline:7px;gap:5px}
 }
+
+/* Concentric lens rings extend the frame towards the viewer while the portrait stays circular. */
+.lens-ring {
+  position:absolute; left:49.64%; transform:translate(-50%,-50%);
+  aspect-ratio:1; border-radius:50%; pointer-events:none;
+}
+.lens-rear {
+  top:51.8%; width:73.4%;
+  background:linear-gradient(145deg,#f6fbff 2%,#caddec 35%,#7798bb 76%,#587ba1);
+  border:1px solid #adc5da;
+  box-shadow:0 8px 0 #a5bfd9,0 14px 21px #183f6940,inset 0 2px 2px #ffffffb3,inset 0 -2px 4px #2e557d40;
+}
+.lens-middle {
+  top:51%; width:69.7%;
+  background:linear-gradient(151deg,#f9fcff 6%,#d4e6f4 40%,#7f9dbd 81%,#688bae);
+  border:1px solid #d4e8f9;
+  box-shadow:0 5px 0 #6586ac,0 8px 10px #244f7842,inset 0 2px 3px #fff;
+}
+.lens-front {
+  top:50.3%; width:65.6%;
+  background:linear-gradient(144deg,#fff 3%,#d8eafa 43%,#9eb9d3 72%,#6b8db3);
+  border:1px solid #e1edf6;
+  box-shadow:0 4px 0 #789fc4,0 6px 8px #183f6947,inset 0 2px 2px #ffffffd9,inset 0 -1px 1px #2e557d55;
+}
+.profile .portrait {box-shadow:0 4px 6px #24486d48,0 1px 2px #183f6926}
+html[data-theme="dark"] .lens-rear {
+  background:linear-gradient(145deg,#587d9d,#365a7c 45%,#142e49);border-color:#567797;box-shadow:0 6px 0 #0f2339,0 14px 21px #0613229c,inset 0 2px 2px #8da9c24a
+}
+html[data-theme="dark"] .lens-middle {
+  background:linear-gradient(145deg,#7c9cbb,#385c81 47%,#1f3a58);border-color:#7896af;box-shadow:0 5px 0 #122a43,0 8px 12px #06132288,inset 0 2px 2px #8da9c255
+}
+html[data-theme="dark"] .lens-front {
+  background:linear-gradient(145deg,#a1bad1,#51769d 45%,#294967);border-color:#90adc7;box-shadow:0 4px 0 #203952,0 7px 9px #06132277,inset 0 2px 2px #c1d5e869
+}
+html[data-theme="dark"] .profile .portrait{box-shadow:0 4px 6px #06132277;border-color:#eaf3fb}
